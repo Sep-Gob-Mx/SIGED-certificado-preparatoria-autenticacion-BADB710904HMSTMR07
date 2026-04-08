@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-BADB710904HMSTMR07
+BADB710904HMSTMR07
